@@ -1,26 +1,33 @@
-# Hi, I'm Raiwat Kumar
+# Raiwat Kumar
 
-**Software developer | Monash IT graduate | Melbourne, Australia**
+**Graduate Software Developer · Monash University · Melbourne, Australia**
 
-I build practical web, AI and native mobile applications. My industry experience includes website development, REST API integrations, backend optimisation and technical troubleshooting.
+I develop web, AI-assisted and native mobile applications, with practical experience in website development, API integration, backend optimisation and technical troubleshooting. I value clear documentation, maintainable software and testing.
 
-## Selected projects
+[Project portfolio](https://github.com/raiwatkumar/software-project-portfolio) · [LinkedIn](https://www.linkedin.com/in/raiwat-kumar/)
 
-| Project | Overview |
-| --- | --- |
-| Campus Connect | Collaborative Monash capstone recruitment platform with AI-assisted candidate workflows, job management and applications. |
-| PantryPal | Independent iOS app using SwiftUI, Core Data, Firebase, Spoonacular REST API and MapKit. |
-| Blinkit GPT | AI customer-support prototype for product and order enquiries. |
-| NutriTrack | Android nutrition tracking application built with Kotlin and Jetpack Compose. |
+## Featured engineering projects
 
-## Technical skills
+| Project | Engineering focus | Technology |
+| --- | --- | --- |
+| [Campus Connect](https://github.com/raiwatkumar/software-project-portfolio#campus-connect--recruitment-platform) | Collaborative recruitment platform with AI-assisted workflows | Full-stack development, APIs, teamwork |
+| [PantryPal](https://github.com/raiwatkumar/software-project-portfolio#pantrypal--native-ios-application) | Native recipe and pantry management; documented unit and logic tests | SwiftUI, Core Data, Firebase, REST APIs, MapKit, XCTest |
+| [NutriTrack](https://github.com/raiwatkumar/software-project-portfolio#nutritrack--android-nutrition-tracking-application) | Android nutrition tracking and data-driven insights | Kotlin, Jetpack Compose, local persistence |
+| [Blinkit GPT frontend](https://github.com/raiwatkumar/blinkit-gpt-frontend) | AI customer-support interface prototype | HTML, CSS, JavaScript, REST API integration |
+| [PinPoint AI](https://github.com/raiwatkumar/Pinpoint-AI-1) | Contextual AI follow-up interaction prototype | React, TypeScript, Vite, Tailwind CSS |
 
-- **Languages:** Python, Java, Swift, Kotlin, JavaScript, SQL
-- **Web and mobile:** React, Flask, FastAPI, SwiftUI, Jetpack Compose, REST APIs
-- **Data and tools:** Firebase, Core Data, Room, Git, GitHub, Postman, XCTest
+The case-study repository documents projects where source-code distribution is restricted or source availability has not been verified. Public prototypes are labelled as such; builds and live deployments are not claimed unless verified.
 
-## Connect
+## Technical toolkit
 
-Open to graduate and junior software development and IT opportunities in Melbourne.
+**Languages:** Python · Java · Swift · Kotlin · JavaScript · TypeScript · SQL
 
-[LinkedIn](https://www.linkedin.com/in/raiwat-kumar/)
+**Web and mobile:** React · FastAPI · Flask · SwiftUI · Jetpack Compose · REST APIs
+
+**Data and testing:** Firebase · Supabase · Core Data · Room · Postman · XCTest
+
+**Developer tools:** Git · GitHub · VS Code · Android Studio
+
+## Currently seeking
+
+Graduate and junior software engineering, IT support and technology roles in Melbourne. Interested in building reliable applications, API-driven services and practical cloud solutions.
